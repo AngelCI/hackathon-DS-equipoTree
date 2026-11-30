@@ -1,0 +1,8 @@
+[
+  {"id": "SAIH-8E05", "fuente": "SAIH Júcar", "punto": "Rambla del Poyo en Riba-roja", "lat": 39.52, "lon": -0.55, "caudal_m3s": 2283, "umbral_alerta_m3s": 150, "hora": "2024-10-29T18:55:00+01:00"},
+  {"id": "SAIH-8E10", "fuente": "SAIH Júcar", "punto": "Barranco de Chiva", "lat": 39.47, "lon": -0.72, "caudal_m3s": 940, "umbral_alerta_m3s": 80, "hora": "2024-10-29T17:40:00+01:00"},
+  {"id": "SAIH-8T02", "fuente": "SAIH Júcar", "punto": "Río Magro en Algemesí", "lat": 39.19, "lon": -0.43, "caudal_m3s": 1500, "umbral_alerta_m3s": 200, "hora": "2024-10-29T21:10:00+01:00"},
+  {"id": "SAIH-8A01", "fuente": "SAIH Júcar", "punto": "Río Turia en La Presa (Manises)", "lat": 39.49, "lon": -0.47, "caudal_m3s": 2100, "umbral_alerta_m3s": 300, "hora": "2024-10-29T20:30:00+01:00"},
+  {"id": "SAIH-8J04", "fuente": "SAIH Júcar", "punto": "Río Júcar en Alzira", "lat": 39.15, "lon": -0.44, "caudal_m3s": 420, "umbral_alerta_m3s": 600, "hora": "2024-10-29T21:00:00+01:00"},
+  {"id": "SAIH-8M01", "fuente": "SAIH Júcar", "punto": "Río Mijares en Vila-real", "lat": 39.94, "lon": -0.10, "caudal_m3s": 12, "umbral_alerta_m3s": 250, "hora": "2024-10-29T21:00:00+01:00"}
+]

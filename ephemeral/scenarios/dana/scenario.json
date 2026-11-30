@@ -1,0 +1,75 @@
+{
+  "title": "DANA / inundación",
+  "description": "Plantilla para cualquier DANA: roles oficiales (meteorología, emergencias, rescate) y no oficiales (voluntariado, observadores) que comparten avisos, anegamientos, vías, personas atrapadas, suministros, albergues y telemetría de campo.",
+  "purpose": "emergency-management",
+  "service": "service/docker-compose.yaml",
+  "port": 1520,
+
+  "roles": {
+    "meteorologia": {
+      "label": "Servicio meteorológico", "official": true,
+      "flows": ["avisos"]
+    },
+    "emergencias": {
+      "label": "Centro de emergencias 112", "official": true,
+      "flows": ["anegamientos", "vias", "atrapados"]
+    },
+    "rescate": {
+      "label": "Unidad de rescate", "official": true,
+      "flows": []
+    },
+    "voluntariado": {
+      "label": "Organización de voluntariado", "official": false,
+      "flows": ["suministros", "telemetria-campo", "albergues"]
+    },
+    "observador": {
+      "label": "Observador (sólo consume)", "official": false,
+      "flows": []
+    }
+  },
+
+  "initial": [
+    {"id": "aemet", "role": "meteorologia", "label": "AEMET"},
+    {"id": "e112",  "role": "emergencias",  "label": "112"},
+    {"id": "ume",   "role": "rescate",      "label": "UME"}
+  ],
+
+  "flows": {
+    "avisos": {
+      "mode": "pull", "path": "/avisos",
+      "title": "Avisos meteorológicos",
+      "description": "Avisos CAP en vigor en la zona del incidente."
+    },
+    "anegamientos": {
+      "mode": "push", "event_type": "anegamiento", "pull_path": "/anegamientos/verificados",
+      "title": "Puntos de anegamiento (verificados)",
+      "description": "Reportes ciudadanos de anegamiento en tiempo real, cada uno con trust_score y veredicto tras cruzarlo con avisos meteorológicos y sensores oficiales y de campo."
+    },
+    "vias": {
+      "mode": "pull", "path": "/vias",
+      "title": "Estado de vías",
+      "description": "Carreteras cortadas, restringidas y corredores de emergencia."
+    },
+    "atrapados": {
+      "mode": "push", "event_type": "atrapados", "pull_path": "/atrapados",
+      "title": "Personas atrapadas",
+      "description": "Localización de personas atrapadas pendientes de rescate. Datos personales sensibles: sólo para rescate.",
+      "prohibit": ["distribute", "derive"]
+    },
+    "suministros": {
+      "mode": "push", "event_type": "suministros", "pull_path": "/suministros",
+      "title": "Necesidades de suministros",
+      "description": "Necesidades de agua, comida, medicación y material recogidas en el terreno."
+    },
+    "telemetria-campo": {
+      "mode": "push", "event_type": "telemetria-campo", "pull_path": "/telemetria",
+      "title": "Telemetría de campo",
+      "description": "Nivel del agua en tiempo real de sensores desplegados en el terreno."
+    },
+    "albergues": {
+      "mode": "pull", "path": "/albergues",
+      "title": "Albergues y plazas disponibles",
+      "description": "Puntos de acogida y plazas libres."
+    }
+  }
+}

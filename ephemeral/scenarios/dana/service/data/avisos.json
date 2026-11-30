@@ -1,0 +1,38 @@
+[
+  {
+    "id": "aemet-cap-2024-10-29-77-rojo-sur",
+    "fuente": "AEMET",
+    "evento": "Lluvias",
+    "nivel": "rojo",
+    "zona": "Litoral sur de Valencia",
+    "centro": {"lat": 39.38, "lon": -0.45},
+    "radio_km": 40,
+    "desde": "2024-10-29T07:36:00+01:00",
+    "hasta": "2024-10-29T23:59:00+01:00",
+    "descripcion": "Precipitación acumulada en 12 horas de 180 l/m2. Peligro extraordinario."
+  },
+  {
+    "id": "aemet-cap-2024-10-29-77-rojo-norte",
+    "fuente": "AEMET",
+    "evento": "Lluvias",
+    "nivel": "rojo",
+    "zona": "Litoral norte de Valencia",
+    "centro": {"lat": 39.55, "lon": -0.40},
+    "radio_km": 30,
+    "desde": "2024-10-29T12:00:00+01:00",
+    "hasta": "2024-10-30T06:00:00+01:00",
+    "descripcion": "Precipitación acumulada en 12 horas de 180 l/m2. Peligro extraordinario."
+  },
+  {
+    "id": "aemet-cap-2024-10-29-77-naranja-interior",
+    "fuente": "AEMET",
+    "evento": "Lluvias",
+    "nivel": "naranja",
+    "zona": "Interior sur de Valencia",
+    "centro": {"lat": 39.43, "lon": -0.85},
+    "radio_km": 35,
+    "desde": "2024-10-29T06:00:00+01:00",
+    "hasta": "2024-10-29T23:59:00+01:00",
+    "descripcion": "Precipitación acumulada en 1 hora de 60 l/m2."
+  }
+]

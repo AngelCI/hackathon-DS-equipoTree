@@ -1,0 +1,79 @@
+{
+  "ds": "dana",
+  "scenario": "dana",
+  "title": "DANA Valencia",
+  "purpose": "emergency-management",
+  "manager": "CECOPI",
+  "authority": "dana-authority",
+  "opened_at": "2026-11-30T14:51:15Z",
+  "expires_at": "2026-12-03T14:51:15Z",
+  "ttl": "72h",
+  "participants": {
+    "aemet": {
+      "id": "aemet",
+      "role": "meteorologia",
+      "label": "AEMET",
+      "official": true,
+      "source": null,
+      "agent": "dana-aemet",
+      "did": "did:jwk:eyJlIjoiQVFBQiIsImt0eSI6IlJTQSIsIm4iOiJpWTJ3UDdERHhOZGFlTWw0aXlxbWpuZjdPRFRqMEFpeTVqejVqMFFUQ095bVpZN1hLanY1czlucjZIdUxqS2Q0MTU2OWpIa1dHclU0STVsLUd5am05WUJvMWNrMndsdmVYMEdZSkdTaGhNUWRyN1RNbDVjcWNsRmMtaUJVOEJEMU95bUF1cElfWTVXU2Y5RlkxTmU5cGhPV3dXdi0wY2FsM0lFajVWTUgwblhVTThKeEQzLWZ1bEJtQUV3VVZaNGRkLUMzeU00UHh4Sm1ycldHZ1ZRTk1ZMGdzeWFZSEhwSndZUmx5VnFXM3NBdVp4Q05IUnFBLVNxQ1RQSUlzNE9oY0NSR29td21SM0d6ODloSktwUmNBb2oyNWV3NGRocDItbmluZUZBSGRBU3B1YVFfX3V4WnQyV1FjUGIzRFhFdS1vRHVMczRnc19fWVdQcjRIRTd0T1EifQ",
+      "joined_at": "2026-11-30T14:51:56Z",
+      "flows": [
+        "avisos"
+      ],
+      "datasets": {
+        "avisos": "[dana] Avisos meteorológicos · AEMET"
+      },
+      "timings_s": {
+        "onboarding": 19.1,
+        "publish": 0.1
+      }
+    },
+    "e112": {
+      "id": "e112",
+      "role": "emergencias",
+      "label": "112",
+      "official": true,
+      "source": null,
+      "agent": "dana-e112",
+      "did": "did:jwk:eyJlIjoiQVFBQiIsImt0eSI6IlJTQSIsIm4iOiJrMmVlZTV2X2NsdnBPc3NrRGhSNVloWjJ6Mlo0bmF6ZDNlMGFwb1MtemdYMU1lYzVxYW9qZDZMN0t5bzh3el9VUHE3VTEtRWJfcXNxSnJ1N0VOS2RQdTJwVWJaOGFjQl9RZWtsUktfWGVhQmZiZkpRT3N3UU9BdkR2MGpJUl9wd2V4SkpGdjdZOU1pRjlhNXBiZVh3amc5dUt4SFBlTE5lSU85c21SUjBBWFVpOXl0aGZ4RFlNeFM4VUNmSWxHUWZHT0Vua3dJN3RRTENHY2FNS0x3bmxOVk5lREZHazB2dHpGLUFZX2pPX3ZQRGZ5bUpKbjVTVElfMEVmV3QtQmJjMzZCWkJCejd0a2JZUTJ6NTJ1dmYyTDRKZXF1WDZad2RJWmF0MUhXRk85b3JoUXYxY1o2V2ozenhKNkVEYUYzOXJyLWE2V2pTd1dWVHhzOTlzcHgyT3cifQ",
+      "joined_at": "2026-11-30T14:52:17Z",
+      "flows": [
+        "anegamientos",
+        "vias",
+        "atrapados"
+      ],
+      "datasets": {
+        "anegamientos": "[dana] Puntos de anegamiento (verificados) · 112",
+        "vias": "[dana] Estado de vías · 112",
+        "atrapados": "[dana] Personas atrapadas · 112"
+      },
+      "timings_s": {
+        "onboarding": 20.6,
+        "publish": 0.1
+      }
+    },
+    "ume": {
+      "id": "ume",
+      "role": "rescate",
+      "label": "UME",
+      "official": true,
+      "source": null,
+      "agent": "dana-ume",
+      "did": "did:jwk:eyJlIjoiQVFBQiIsImt0eSI6IlJTQSIsIm4iOiJ5NHB4YUF1c21vS2Jpa3pBZ2tHTkZDMXhRUWFIeXd4SXR3NlV0TTVELXBkbVlMOFA2Y2NKa2ZPTFozdTQzeHN4N2JQYmV1U0hiTVFUYjhYRTlXSVR3MFJLVXQxS3lmejlHQUxEcEhZa1hIei1mal9xQTBIX3RiY1J3VEhvSFYxemwtRl9yVnl2ZFdaY2ZpR2k2WnI2eVJ6aDhjOXo3SXVZRWxqQ1FBZkZXcXZseVNmcTBVUVYyaGx3cXFNTmRwTERVV0Zqc25UNzBoejVaM3k4V2FsZEQ4MGlUNUEyV29YZk5xRDR2MkI3NURqQ1BSSGJ5RXl4UGpaZXlCU2tFbWFfUTZibjdFQVA0LWt3Z1VvX3dpbG9GOUFFNWJvR1VUTG1vQk5wWFhkSVhBZ1VPaklUWTZqN1lBaVhLRFZ0RDU0VE5wMlNmLU1tRU1kek1MQUZJdlpHRFEifQ",
+      "joined_at": "2026-11-30T14:52:38Z",
+      "flows": [],
+      "datasets": {},
+      "timings_s": {
+        "onboarding": 20.9,
+        "publish": 0.0
+      }
+    }
+  },
+  "timings_s": {
+    "authority": 19.1,
+    "open_total": 82.9
+  },
+  "status": "open",
+  "authority_did": null
+}

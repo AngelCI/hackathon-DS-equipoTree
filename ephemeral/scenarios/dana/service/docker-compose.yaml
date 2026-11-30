@@ -1,0 +1,26 @@
+name: ${EUNOMIA_PREFIX:-eunomia}-ephemeral-dana
+
+services:
+  hub:
+    image: python:3.12-alpine
+    container_name: "${EUNOMIA_PREFIX:-eunomia}-ephemeral-dana-hub"
+    command: ["python", "-u", "/app/hub.py"]
+    environment:
+      HUB_PORT: "8080"
+      HUB_EVENT_PERIOD: "${HUB_EVENT_PERIOD:-2.5}"
+      AEMET_API_KEY: "${AEMET_API_KEY:-}"
+      AEMET_LIVE: "${AEMET_LIVE:-0}"
+    ports:
+      - "${EPHEMERAL_HUB_PORT:-1520}:8080"
+    volumes:
+      - ./hub.py:/app/hub.py:ro
+      - ./data:/app/data:ro
+    # The hub POSTs pushed events to the agents, which it reaches on the host.
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health', timeout=2)"]
+      interval: 2s
+      timeout: 3s
+      retries: 20

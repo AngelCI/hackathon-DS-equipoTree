@@ -1,0 +1,8 @@
+[
+  {"id": "ATR-0101", "municipio": "Paiporta", "lugar": "Calle Mestre Serrano, planta baja", "personas": 3, "vulnerables": "persona mayor con movilidad reducida", "lat": 39.427, "lon": -0.417},
+  {"id": "ATR-0102", "municipio": "Picanya", "lugar": "Garaje comunitario, sótano -1", "personas": 2, "vulnerables": "", "lat": 39.434, "lon": -0.434},
+  {"id": "ATR-0103", "municipio": "Benetússer", "lugar": "Tejado de vivienda unifamiliar", "personas": 4, "vulnerables": "dos menores", "lat": 39.422, "lon": -0.396},
+  {"id": "ATR-0104", "municipio": "Chiva", "lugar": "Vehículo atrapado junto al barranco", "personas": 1, "vulnerables": "", "lat": 39.470, "lon": -0.716},
+  {"id": "ATR-0105", "municipio": "Algemesí", "lugar": "Residencia, primera planta", "personas": 12, "vulnerables": "residentes dependientes", "lat": 39.190, "lon": -0.435},
+  {"id": "ATR-0106", "municipio": "Aldaia", "lugar": "Centro comercial, aparcamiento", "personas": 6, "vulnerables": "", "lat": 39.465, "lon": -0.460}
+]

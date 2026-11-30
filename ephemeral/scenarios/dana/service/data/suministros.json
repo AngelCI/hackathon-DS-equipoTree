@@ -1,0 +1,8 @@
+[
+  {"id": "SUM-001", "operador": "voluntarios", "municipio": "Paiporta", "punto": "Polideportivo municipal", "necesidad": "agua potable", "cantidad": "5.000 l", "prioridad": "alta", "lat": 39.428, "lon": -0.418},
+  {"id": "SUM-002", "operador": "voluntarios", "municipio": "Catarroja", "punto": "Plaza Mayor", "necesidad": "palas y botas", "cantidad": "300 uds", "prioridad": "alta", "lat": 39.403, "lon": -0.403},
+  {"id": "SUM-003", "operador": "voluntarios", "municipio": "Sedaví", "punto": "Centro de salud", "necesidad": "insulina y medicación crónica", "cantidad": "urgente", "prioridad": "crítica", "lat": 39.426, "lon": -0.385},
+  {"id": "SUM-004", "operador": "cruz-roja", "municipio": "Alfafar", "punto": "Barrio Orba", "necesidad": "bombas de achique", "cantidad": "15 uds", "prioridad": "alta", "lat": 39.417, "lon": -0.391},
+  {"id": "SUM-005", "operador": "cruz-roja", "municipio": "Chiva", "punto": "Ayuntamiento", "necesidad": "generadores eléctricos", "cantidad": "6 uds", "prioridad": "media", "lat": 39.468, "lon": -0.718},
+  {"id": "SUM-006", "operador": "cruz-roja", "municipio": "Massanassa", "punto": "Colegio público", "necesidad": "comida preparada", "cantidad": "800 raciones", "prioridad": "alta", "lat": 39.411, "lon": -0.398}
+]

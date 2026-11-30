@@ -1,0 +1,25 @@
+{
+  "authentication": { "type": "NO_AUTH" },
+  "interaction": {
+    "mode": "PUSH",
+    "subscribe": {
+      "protocol": "HTTP",
+      "urlTemplate": "{{__SUB_URL__}}",
+      "method": "POST",
+      "headers": { "Content-Type": "application/json" },
+      "bodyTemplate": "{\"url\": \"{{__SYS_OWN_URL_DOCKER__}}{{__RUNTIME_INGRESS__}}\", \"event_type\": \"{{__EVENT_TYPE__}}\"}"
+    },
+    "unsubscribe": {
+      "protocol": "HTTP",
+      "urlTemplate": "{{__UNSUB_URL__}}/{{__RUNTIME_JSON_{.subscription.data.ID}__}}",
+      "method": "POST",
+      "headers": {},
+      "bodyTemplate": "{}"
+    }
+  },
+  "parameters": [
+    { "paramType": "STRING", "name": "SUB_URL", "title": "Subscription URL", "required": true },
+    { "paramType": "STRING", "name": "UNSUB_URL", "title": "Unsubscription base URL", "required": true },
+    { "paramType": "STRING", "name": "EVENT_TYPE", "title": "Event type", "required": true }
+  ]
+}

@@ -1,0 +1,6 @@
+[
+  {"id": "ALB-01", "operador": "cruz-roja", "municipio": "Valencia", "punto": "Pabellón Fuente de San Luis", "plazas_totales": 400, "plazas_libres": 120, "servicios": ["comida", "atención sanitaria"], "lat": 39.452, "lon": -0.371},
+  {"id": "ALB-02", "operador": "cruz-roja", "municipio": "Torrent", "punto": "Polideportivo El Vedat", "plazas_totales": 150, "plazas_libres": 35, "servicios": ["comida", "apoyo psicosocial"], "lat": 39.427, "lon": -0.482},
+  {"id": "ALB-03", "operador": "voluntarios", "municipio": "Picassent", "punto": "Casa de la Cultura", "plazas_totales": 80, "plazas_libres": 52, "servicios": ["comida"], "lat": 39.363, "lon": -0.459},
+  {"id": "ALB-04", "operador": "voluntarios", "municipio": "Alzira", "punto": "Colegio público", "plazas_totales": 120, "plazas_libres": 0, "servicios": ["comida", "duchas"], "lat": 39.151, "lon": -0.437}
+]

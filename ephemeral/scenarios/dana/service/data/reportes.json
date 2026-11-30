@@ -1,0 +1,14 @@
+[
+  {"id": "REP-1001", "canal": "112 llamada", "municipio": "Paiporta", "texto": "El barranco se ha desbordado, el agua llega a 1,5 m en la calle", "nivel_agua_cm": 150, "lat": 39.428, "lon": -0.420},
+  {"id": "REP-1002", "canal": "app ciudadana", "municipio": "Morella", "texto": "Riada enorme en el centro, coches flotando", "nivel_agua_cm": 120, "lat": 40.619, "lon": -0.101},
+  {"id": "REP-1003", "canal": "112 llamada", "municipio": "Catarroja", "texto": "Agua entrando en los bajos, sube muy rápido", "nivel_agua_cm": 90, "lat": 39.403, "lon": -0.405},
+  {"id": "REP-1004", "canal": "red social", "municipio": "Castelló de la Plana", "texto": "Se ha roto una presa, evacuad ya", "nivel_agua_cm": 300, "lat": 39.986, "lon": -0.051},
+  {"id": "REP-1005", "canal": "112 llamada", "municipio": "Chiva", "texto": "Puente sobre el barranco arrastrado", "nivel_agua_cm": 200, "lat": 39.469, "lon": -0.719},
+  {"id": "REP-1006", "canal": "app ciudadana", "municipio": "Massanassa", "texto": "Calles anegadas, gente en los balcones", "nivel_agua_cm": 110, "lat": 39.411, "lon": -0.399},
+  {"id": "REP-1007", "canal": "red social", "municipio": "Alicante", "texto": "Inundación total en la Explanada", "nivel_agua_cm": 250, "lat": 38.343, "lon": -0.483},
+  {"id": "REP-1008", "canal": "112 llamada", "municipio": "Algemesí", "texto": "El Magro se ha salido, agua en la residencia", "nivel_agua_cm": 130, "lat": 39.190, "lon": -0.437},
+  {"id": "REP-1009", "canal": "app ciudadana", "municipio": "Sedaví", "texto": "Coches amontonados, agua a la altura del pecho", "nivel_agua_cm": 140, "lat": 39.426, "lon": -0.386},
+  {"id": "REP-1010", "canal": "red social", "municipio": "Paiporta", "texto": "Agua a 9 metros, el pueblo ha desaparecido", "nivel_agua_cm": 900, "lat": 39.428, "lon": -0.418},
+  {"id": "REP-1011", "canal": "112 llamada", "municipio": "Aldaia", "texto": "Gente atrapada en el parking del centro comercial", "nivel_agua_cm": 180, "lat": 39.465, "lon": -0.460},
+  {"id": "REP-1012", "canal": "app ciudadana", "municipio": "Benetússer", "texto": "La planta baja está totalmente inundada", "nivel_agua_cm": 160, "lat": 39.422, "lon": -0.396}
+]

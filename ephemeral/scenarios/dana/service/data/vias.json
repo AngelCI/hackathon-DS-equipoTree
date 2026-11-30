@@ -1,0 +1,9 @@
+[
+  {"via": "A-3", "tramo": "Chiva - Buñol (pk 330-345)", "estado": "cortada", "motivo": "calzada arrasada", "lat": 39.47, "lon": -0.75},
+  {"via": "V-31", "tramo": "Pista de Silla, acceso Valencia sur", "estado": "cortada", "motivo": "vehículos arrastrados", "lat": 39.43, "lon": -0.39},
+  {"via": "CV-33", "tramo": "Torrent - Picassent", "estado": "cortada", "motivo": "puente dañado", "lat": 39.41, "lon": -0.45},
+  {"via": "CV-36", "tramo": "Torrent - Valencia", "estado": "cortada", "motivo": "anegada", "lat": 39.43, "lon": -0.43},
+  {"via": "A-7", "tramo": "Circunvalación Valencia (Paterna - Silla)", "estado": "restringida", "motivo": "solo vehículos de emergencia", "lat": 39.47, "lon": -0.48},
+  {"via": "V-30", "tramo": "Nuevo cauce del Turia", "estado": "abierta", "motivo": "corredor de emergencia UME", "lat": 39.46, "lon": -0.40},
+  {"via": "CV-400", "tramo": "Valencia - Benetússer", "estado": "cortada", "motivo": "lodo y vehículos", "lat": 39.43, "lon": -0.39}
+]
